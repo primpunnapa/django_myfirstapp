@@ -16,6 +16,7 @@ build/
 venv/
 ENV/
 env/
+myvenv/       
 *.env
 *.venv
 
@@ -25,9 +26,10 @@ db.sqlite3
 db.sqlite3-journal
 media/
 
-# Static files
+# Static files (collected)
 staticfiles/
-static/
+# But keep app-level static/ directories
+!*/static/
 
 # IDEs & Editors
 .vscode/
